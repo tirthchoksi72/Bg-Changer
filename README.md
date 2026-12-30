@@ -1,5 +1,8 @@
 # Bg-Changer
 
+> 📦 **Migrated from [@Tirthchoksi22](https://github.com/Tirthchoksi22/Bg-Changer)**: this is my own project, moved here from my original GitHub account. I lost access to that account after losing its security credentials (2FA/recovery), so I've moved all my repositories to this new account, [@tirthchoksi72](https://github.com/tirthchoksi72). The full commit history is preserved, and you can compare it with the original repo.
+
+
 A simple React app that changes the page background to whichever colour you click. It's a small exercise in React state and Tailwind CSS.
 
 ## Features
